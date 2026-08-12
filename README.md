@@ -1,30 +1,59 @@
-# Dhruv Mittal — Portfolio
+## Built With
 
-A static, GitHub Pages-compatible personal portfolio built with plain HTML, CSS, and JavaScript.
+The portfolio intentionally avoids unnecessary frameworks and backend dependencies.
 
-## Structure
+HTML5
+CSS3
+Vanilla JavaScript
+GitHub Pages
 
-- `index.html` — semantic site content and hash-routed views
-- `styles.css` — complete visual system and responsive layout
-- `script.js` — navigation transitions, pointer interactions, mobile menu, and accessibility behavior
-- `assets/Dhruv_Mittal_Resume.pdf` — résumé linked from the site
-- `assets/favicon.svg` — site icon
+This keeps the website lightweight, portable, fast, and easy to maintain.
 
-## Deploy on GitHub Pages
+## Project Structure
 
-1. Create a new GitHub repository.
-2. Add these files at the repository root.
-3. Commit and push to the `main` branch.
-4. Open **Settings → Pages** in the repository.
-5. Under **Build and deployment**, select **Deploy from a branch**.
-6. Select `main` and `/(root)`, then save.
+DMittz.github.io/
+├── index.html
+├── styles.css
+├── script.js
+├── README.md
+├── .nojekyll
+└── assets/
+    ├── Dhruv_Mittal_Resume.pdf
+    └── favicon.svg
 
-No build step, package manager, backend, database, or server is required.
+## Running Locally
 
-## Repository project deployment
+Clone the repository:
 
-All internal asset paths are relative (`./...`) and the site uses hash routes such as `#/projects`, so it works both at a user Pages root and under a project repository URL.
+git clone https://github.com/DMittz/DMittz.github.io.git
+cd DMittz.github.io
 
-## Content source
+You can open index.html directly in your browser, or run a simple local server:
 
-Professional details are based on the supplied résumé. If you later want to add a headshot, additional experience, publication links, or project repository URLs, edit the corresponding sections in `index.html`.
+python -m http.server 8000
+
+Then visit http://localhost:8000.
+
+## Deployment
+
+This site is deployed using GitHub Pages from the main branch.
+
+Changes pushed to the repository can be published with:
+
+git add .
+git commit -m "Update portfolio"
+git push
+
+## Connect
+
+Portfolio: https://dmittz.github.io
+
+GitHub: https://github.com/DMittz
+
+LinkedIn: https://www.linkedin.com/in/dhruv-mittal/
+
+Email: dmittal@ucsd.edu
+
+## License
+
+The source code for this portfolio is available for reference. Personal content, résumé information, written material, and branding remain the property of Dhruv Mittal.
